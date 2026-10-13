@@ -1500,10 +1500,20 @@ main {
 
 /* ===== RESPONSIVE DESIGN ===== */
 @media (max-width: 768px) {
+    .nav-container {
+        gap: var(--spacing-sm);
+        padding: 0 var(--spacing-sm);
+    }
+
+    .nav-logo,
+    .logo-text {
+        min-width: 0;
+    }
+
     .nav-menu {
         display: none;
         position: absolute;
-        top: 60px;
+        top: 100%;
         left: 0;
         right: 0;
         flex-direction: column;
@@ -1525,7 +1535,17 @@ main {
         grid-template-columns: 1fr;
         gap: var(--spacing-lg);
     }
-    
+
+    .hero-content,
+    .hero-visual,
+    .about-text,
+    .about-visual,
+    .service-detail-body > *,
+    .booking-layout > *,
+    .footer-section {
+        min-width: 0;
+    }
+
     .hero-content h1 {
         font-size: 2.2rem;
     }
@@ -1567,7 +1587,42 @@ main {
 
 @media (max-width: 480px) {
     .section-container {
+        padding: var(--spacing-lg) 0.75rem;
+    }
+
+    .page-header {
         padding: var(--spacing-lg) var(--spacing-sm);
+    }
+
+    .page-header .section-container {
+        padding: var(--spacing-sm) 0;
+    }
+
+    .page-header h1 {
+        font-size: clamp(1.75rem, 8vw, 2.2rem);
+    }
+
+    .services-preview,
+    .services-section,
+    .service-detail-section,
+    .booking-section,
+    .about-section,
+    .contact-section,
+    .map-section,
+    .repair-section,
+    .why-choose-us,
+    .stats-section,
+    .cta-section {
+        padding-left: var(--spacing-sm);
+        padding-right: var(--spacing-sm);
+    }
+
+    .home-page .hero-content h1 {
+        font-size: clamp(1.7rem, 9vw, 2.2rem);
+    }
+
+    .home-page .hero-image-container {
+        max-width: min(100%, 300px);
     }
     
     .hero {
@@ -1585,6 +1640,11 @@ main {
     
     .services-grid {
         grid-template-columns: 1fr;
+    }
+
+    .services-grid-full,
+    .footer-content {
+        grid-template-columns: minmax(0, 1fr);
     }
     
     .features-grid {
@@ -1608,5 +1668,29 @@ main {
 
     .time-slot-grid {
         grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        padding: var(--spacing-lg) var(--spacing-sm);
+    }
+
+    .service-detail-header,
+    .service-detail-body,
+    .booking-panel,
+    .booking-side-panel {
+        padding: var(--spacing-sm);
+    }
+
+    .service-charge-table th,
+    .service-charge-table td {
+        padding: 0.6rem 0.5rem;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-info,
+    .contact-list li,
+    .footer-section li,
+    .booking-summary-list li {
+        overflow-wrap: anywhere;
     }
 }
