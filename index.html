@@ -2,61 +2,175 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Shivkrupa Mobile & Electronics provides TV, mobile and electronics repair services in Pune.">
-    <meta name="keywords" content="TV Repair, Mobile Repair, Electronics Repair, Remote Sales, Shivkrupa">
-    <meta property="og:title" content="Shivkrupa Mobile & Electronics | TV & Mobile Repair">
-    <meta property="og:description" content="Shivkrupa Mobile & Electronics provides TV, mobile and electronics repair services.">
-    <meta property="og:type" content="business.business">
-    <title>Shivkrupa Mobile & Electronics | TV & Mobile Repair</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Fast LED TV, LCD TV and mobile repair in Lohegaon, Pune. Get a free diagnosis, same-day service and warranty on repairs from Shivkrupa.">
+    <meta name="keywords" content="LED TV repair Lohegaon, mobile repair Lohegaon, TV repair Dhanori, electronics repair Pune">
+    <meta property="og:title" content="Fast TV & Mobile Repair in Lohegaon | Shivkrupa">
+    <meta property="og:description" content="Free diagnosis, same-day service and warranty on repairs. Call Shivkrupa Mobile & Electronics in Lohegaon, Pune.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="static/images/hero-tv-mobile.png">
+    <meta property="og:locale" content="en_IN">
+    <title>LED TV & Mobile Repair in Lohegaon, Pune | Shivkrupa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/css/style.css">
+    <!-- EDIT: Replace example.com with the live website domain; keep schema hours synced with contact.html and static/js/script.js. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Shivkrupa Mobile & Electronics",
-        "description": "Professional TV, Mobile and Electronics Repair Services",
-        "telephone": "+91-9860310070",
+        "description": "LED/LCD TV repair, mobile repair, display replacement, electronics repair and remote sales in Lohegaon, Pune.",
+        "telephone": ["+91-9860310070", "+91-7767887645"],
+        "url": "https://www.example.com/",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Sr.No.281, Gajanan Dairy backside H3, Pre School, Dhanori-Lohegaon Rd, opposite Porwal Road, Kutwal Colony, Lohegaon, Pune, Maharashtra 411047",
-            "addressLocality": "Pune",
+            "streetAddress": "Sr.No.281, Gajanan Dairy backside H3, Pre School, Dhanori-Lohegaon Rd, opposite Porwal Road, Kutwal Colony",
+            "addressLocality": "Lohegaon, Pune",
             "addressRegion": "Maharashtra",
-            "postalCode": "411047"
+            "postalCode": "411047",
+            "addressCountry": "IN"
         },
-        "priceRange": "Affordable"
+        "areaServed": ["Lohegaon", "Dhanori", "Viman Nagar", "Kharadi", "Wagholi", "Pride World City", "Vishrantwadi"],
+        "openingHoursSpecification": [
+            {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"},
+            {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"17:00"}
+        ],
+        "priceRange": "₹₹"
     }
     </script>
 </head>
 <body class="home-page">
-    <header class="navbar"><div class="nav-container">
-        <a class="nav-logo" href="index.html"><img src="static/images/shivkrupa-logo.png" alt="Shivkrupa logo" class="logo-image"><span class="logo-text"><span class="logo-main">SHIVKRUPA</span><span class="logo-sub">Mobile & Electronics</span></span></a>
-        <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
-        <nav class="nav-menu" id="navMenu">
-            <a href="index.html" class="nav-item">Home</a><a href="services.html" class="nav-item">Services</a><a href="about.html" class="nav-item">About Us</a><a href="contact.html" class="nav-item">Contact Us</a>
-        </nav>
-    </div></header>
+    <header class="navbar">
+        <div class="nav-container">
+            <a class="nav-logo" href="index.html" aria-label="Shivkrupa Mobile & Electronics home">
+                <img src="static/images/shivkrupa-logo.png" alt="Shivkrupa Mobile & Electronics logo" class="logo-image" width="46" height="46">
+                <span class="logo-text"><span class="logo-main">SHIVKRUPA</span><span class="logo-sub">Mobile & Electronics</span></span>
+            </a>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-controls="navMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+                <a href="index.html" class="nav-item" aria-current="page">Home</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="about.html" class="nav-item">About Us</a>
+                <a href="contact.html" class="nav-item">Contact Us</a>
+            </nav>
+        </div>
+    </header>
     <main>
-        <section class="hero"><div class="hero-container"><div class="hero-content">
-            <h1 class="hero-title">SHIVKRUPA</h1><h2 class="hero-subtitle">MOBILE & ELECTRONICS</h2>
-            <p class="hero-tagline">TV & Mobile Repair | Remote Sales | Electronics Repair</p>
-            <p class="hero-description">We provide reliable and affordable repair services for all types of LED LCD TVs, Smartphones and Electronic devices.</p>
-            <div class="hero-buttons">
-                <a href="tel:+91-9860310070" class="btn btn-primary"><img src="static/images/call-button.png" alt="Call" class="call-button-image"><span>CALL NOW</span></a>
-                <a href="services.html" class="btn btn-primary book-now-button"><span>BOOK NOW</span></a>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow">Local repair experts · Lohegaon, Pune</span>
+                    <h1>Fast TV &amp; Mobile Repair in Lohegaon, Pune</h1>
+                    <p class="hero-lead">Free diagnosis - Same-day service - Warranty on repairs</p>
+                    <p class="hero-description">Friendly, dependable repair support for LED/LCD TVs, smartphones and electronics in Lohegaon and nearby Pune neighborhoods.</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+91-9860310070" class="btn" aria-label="Call Shivkrupa at +91 98603 10070">☎ Call Now</a>
+                        <a href="https://wa.me/919860310070" class="btn btn-secondary" target="_blank" rel="noopener" aria-label="Chat with Shivkrupa on WhatsApp">WhatsApp Us</a>
+                    </div>
+                    <div class="trust-row"><span>✓ Clear estimates</span><span>✓ Careful repairs</span><span>✓ Local support</span></div>
+                </div>
+                <div class="hero-visual">
+                    <img class="hero-image" src="static/images/hero-tv-mobile.png" alt="Television and mobile phone repair services at Shivkrupa" width="560" height="460" fetchpriority="high">
+                </div>
             </div>
-        </div><div class="hero-visual"><div class="hero-image-container"><div class="hero-device-image"><img src="static/images/hero-tv-mobile.png" alt="TV and mobile devices" class="hero-image"></div></div></div></div></section>
-        <section class="services-preview"><div class="section-container"><h2 class="section-title">OUR TV SERVICES</h2><p class="section-subtitle">Expert home TV support with safe, professional service.</p>
-            <div class="services-grid" id="homeServiceCards"></div>
-        </div></section>
-       
+        </section>
+
+        <section class="section" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">What we do</span>
+                    <h2 id="services-heading">TV, Mobile &amp; Electronics Services</h2>
+                    <p>Practical repair help for the devices you rely on every day.</p>
+                </div>
+                <div class="grid service-grid" id="homeServiceCards" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="section section-soft" aria-labelledby="why-heading">
+            <div class="container">
+                <div class="section-heading"><span class="eyebrow">The Shivkrupa difference</span><h2 id="why-heading">Why Choose Us</h2></div>
+                <div class="grid feature-grid">
+                    <article class="feature-card"><span class="feature-icon" aria-hidden="true">🧰</span><h3>Experienced technicians</h3><p>Careful fault finding and repair experience across TVs, phones and electronics.</p></article>
+                    <article class="feature-card"><span class="feature-icon" aria-hidden="true">✓</span><h3>Genuine parts</h3><p>Quality replacement parts are discussed with you before repair work begins.</p></article>
+                    <article class="feature-card"><span class="feature-icon" aria-hidden="true">₹</span><h3>Transparent pricing</h3><p>Understand the issue and estimate before approving the repair.</p></article>
+                    <article class="feature-card"><span class="feature-icon" aria-hidden="true">🛡️</span><h3>Repair warranty</h3><p>Warranty details are shared for eligible repairs and parts.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="brands-heading">
+            <div class="container">
+                <div class="section-heading"><span class="eyebrow">Many popular brands supported</span><h2 id="brands-heading">Brands We Repair</h2><p>Ask us about your model and the parts available.</p></div>
+                <div class="brand-strip" aria-label="Supported brands"><span class="brand-chip">Samsung</span><span class="brand-chip">LG</span><span class="brand-chip">Sony</span><span class="brand-chip">Mi</span><span class="brand-chip">Vivo</span><span class="brand-chip">Oppo</span><span class="brand-chip">Realme</span><span class="brand-chip">OnePlus</span><span class="brand-chip">Motorola</span><span class="brand-chip">TCL</span></div>
+            </div>
+        </section>
+
+        <section class="section section-soft" aria-labelledby="reviews-heading">
+            <div class="container">
+                <div class="section-heading"><span class="eyebrow">Local customer feedback</span><h2 id="reviews-heading">Reviews from Our Customers</h2></div>
+                <p class="rating-summary" aria-label="Google rating: 4.9 out of 5 from 255 reviews">★ 4.9 / 5 <span>from 255 Google reviews</span></p>
+                <div class="grid review-grid">
+                    <article class="review-card"><p aria-label="5 out of 5 stars">★★★★★</p><blockquote>I’m extremely satisfied with the excellent service provided. The team offered a free home visit, quickly diagnosed the issue with my TV, and repaired it within just one day. I also really appreciated the free pickup and drop service, which made the entire process convenient and stress-free. Great experience overall – highly recommended!</blockquote><p class="review-author">— Parimal Mohapatra</p></article>
+                    <article class="review-card"><p aria-label="5 out of 5 stars">★★★★★</p><blockquote>Very nice service from them impressed. I was very concerned as my TV suddenly started acting and was told it will cost alot to be repaired by BPL. But shivkrupa helped and fixed it within few hours also they travelled far for my repair service really thankful.</blockquote><p class="review-author">— Shubham Pandey</p></article>
+                    <article class="review-card"><p aria-label="5 out of 5 stars">★★★★★</p><blockquote>My lg 65 inch qled tv repair, work proper, reasonable rate, delivery time fast and pick up drop free. Technician very good convincing. Thank you.</blockquote><p class="review-author">— Ashwini Rathod</p></article>
+                </div>
+                <p><a class="btn btn-secondary btn-small" href="https://www.google.com/maps/search/?api=1&amp;query=Shivkrupa%20Mobile%20%26%20Electronics%2C%20Lohegaon%2C%20Pune" target="_blank" rel="noopener noreferrer">Find us and read reviews on Google</a></p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="price-heading">
+            <div class="container">
+                <div class="section-heading"><span class="eyebrow">Indicative prices</span><h2 id="price-heading">Repair Price Guide</h2><p>Final price depends on device model, diagnosis and part availability.</p></div>
+                <p>Prices are indicative and may vary by model, parts and diagnosis. Please confirm the final estimate before work begins.</p>
+                <div class="table-wrap"><table><thead><tr><th scope="col">Service</th><th scope="col">Typical time</th><th scope="col">Price details</th></tr></thead><tbody>
+                    <tr><td>LED / LCD TV repair</td><td>Same day to 2 days</td><td><a class="btn btn-small" href="price-guide.html#tv-repair">View price chart</a></td></tr>
+                    <tr><td>Mobile repair</td><td>Same day</td><td><a class="btn btn-small" href="https://wa.me/919860310070?text=Please%20share%20the%20price%20for%20mobile%20repair" target="_blank" rel="noopener noreferrer">Ask for price</a></td></tr>
+                    <tr><td>Display replacement</td><td>Same day, subject to stock</td><td><a class="btn btn-small" href="https://wa.me/919860310070?text=Please%20share%20the%20price%20for%20display%20replacement" target="_blank" rel="noopener noreferrer">Ask for price</a></td></tr>
+                    <tr><td>Electronics repair</td><td>1–3 days</td><td><a class="btn btn-small" href="price-guide.html#minor-repairs">View price chart</a></td></tr>
+                    <tr><td>Remote sales</td><td>Confirm availability</td><td><a class="btn btn-small" href="price-guide.html#accessories">View price chart</a></td></tr>
+                    <tr><td>TV installation</td><td>By appointment</td><td><a class="btn btn-small" href="price-guide.html#tv-installation">View price chart</a></td></tr>
+                    <tr><td>TV uninstallation</td><td>By appointment</td><td><a class="btn btn-small" href="price-guide.html#tv-uninstallation">View price chart</a></td></tr>
+                </tbody></table></div>
+            </div>
+        </section>
+
+        <section class="section section-soft" aria-labelledby="faq-heading">
+            <div class="container">
+                <div class="section-heading"><span class="eyebrow">Good to know</span><h2 id="faq-heading">Frequently Asked Questions</h2></div>
+                <div class="faq-list">
+                    <details class="faq-item"><summary>How long does a repair take?</summary><div class="faq-answer"><p>Many common repairs can be completed the same day. Diagnosis, model and parts availability can affect timing; we will confirm an estimate after checking the device.</p></div></details>
+                    <details class="faq-item"><summary>Do you offer home visits?</summary><div class="faq-answer"><p>Home visits can be requested for suitable TV services in nearby areas. Contact us to confirm availability and any visit charges before booking.</p></div></details>
+                    <details class="faq-item"><summary>Is there a warranty on repairs?</summary><div class="faq-answer"><p>Warranty may apply to eligible repairs and parts. We will explain the applicable coverage before you approve the work.</p></div></details>
+                    <details class="faq-item"><summary>Is diagnosis free?</summary><div class="faq-answer"><p>Diagnosis is free as an initial estimate for in-shop enquiries. A home inspection or specific service may have a charge; please confirm before arranging a visit.</p></div></details>
+                    <details class="faq-item"><summary>Can you pick up and deliver my device?</summary><div class="faq-answer"><p>Pickup and delivery availability depends on your location and device. Call or WhatsApp to check before sending your device.</p></div></details>
+                    <details class="faq-item"><summary>Which payment methods do you accept?</summary><div class="faq-answer"><p>Ask us which payment options are currently available when you confirm your repair.</p></div></details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="areas-heading">
+            <div class="container"><div class="section-heading"><span class="eyebrow">Serving Pune neighborhoods</span><h2 id="areas-heading">Service Areas</h2><p>Call to confirm service availability for your location.</p></div>
+                <ul class="area-list"><li>Lohegaon</li><li>Dhanori</li><li>Viman Nagar</li><li>Kharadi</li><li>Wagholi</li><li>Pride World City</li><li>Vishrantwadi</li></ul>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container"><div class="cta-banner"><h2>Need a TV or Mobile Repair?</h2><p>Talk to our local team about your device, the issue and the next available service time.</p><a class="btn btn-light" href="tel:+91-9860310070">Call +91-9860310070</a> <a class="btn btn-secondary" href="https://wa.me/919860310070" target="_blank" rel="noopener">Message on WhatsApp</a></div></div>
+        </section>
     </main>
-    <footer class="footer"><div class="footer-container"><div class="footer-content">
-        <div class="footer-section"><div class="footer-logo"><img src="static/images/shivkrupa-logo.png" alt="Shivkrupa logo" class="footer-logo-image"><div class="footer-logo-text"><div class="footer-logo-main">SHIVKRUPA</div><div class="footer-logo-sub">MOBILE & ELECTRONICS</div></div></div><p class="footer-desc">Your one-stop solution for Mobile, TV & Electronics Repair Services.</p></div>
-        <div class="footer-section"><h4>QUICK LINKS</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-        <div class="footer-section"><h4>OUR SERVICES</h4><ul><li><a href="services.html">📺 TV Repair</a></li><li><a href="services.html">📱 Mobile Repair</a></li><li><a href="services.html">🖥️ Display Replacement</a></li><li><a href="services.html">⚙️ Electronics Repair</a></li><li><a href="services.html">📡 Remote Sales</a></li></ul></div>
-        <div class="footer-section"><h4>CONTACT US</h4><ul class="contact-list"><li><a href="tel:+91-9860310070">📞 +91-9860310070 / 7767887645</a></li><li><a href="https://wa.me/919860310070">💬 WhatsApp Us</a></li><li>📍 Shivkrupa Mobile & Electronics</li><li>Sr.No.281, Gajanan Dairy backside H3, Pre School, Dhanori-Lohegaon Rd, opposite Porwal Road, Kutwal Colony, Lohegaon, Pune, Maharashtra 411047</li></ul></div>
-    </div></div><div class="footer-bottom"><p>&copy; 2026 Shivkrupa Mobile & Electronics. All Rights Reserved.</p></div></footer>
-    <script src="static/js/script.js"></script>
+    <footer class="footer">
+        <div class="footer-container"><div class="footer-content">
+            <div class="footer-section"><div class="footer-logo"><img src="static/images/shivkrupa-logo.png" alt="Shivkrupa logo" class="footer-logo-image" width="44" height="44" loading="lazy"><div><div class="footer-logo-main">SHIVKRUPA</div><div class="footer-logo-sub">MOBILE &amp; ELECTRONICS</div></div></div><p>Your local support for TV, mobile and electronics repair in Pune.</p></div>
+            <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services &amp; Request</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact &amp; Directions</a></li></ul></div>
+            <div class="footer-section"><h4>Services &amp; Hours</h4><ul><li><a href="services.html">LED / LCD TV repair</a></li><li><a href="services.html">Mobile &amp; display repair</a></li><li><a href="services.html">Electronics repair</a></li><li><a href="services.html">Remote sales</a></li><!-- EDIT: Keep footer hours aligned with contact.html, static/js/script.js and this page's schema. --><li>Mon–Sat: 10:00–20:00</li><li>Sun: 11:00–17:00</li></ul></div>
+            <div class="footer-section"><h4>Contact</h4><ul><li><a href="tel:+91-9860310070">+91-9860310070</a></li><li><a href="tel:+91-7767887645">+91-7767887645</a></li><li><a href="https://wa.me/919860310070" target="_blank" rel="noopener">WhatsApp us</a></li><li><address>Sr.No.281, Gajanan Dairy backside H3, Pre School, Dhanori-Lohegaon Rd, opposite Porwal Road, Kutwal Colony, Lohegaon, Pune, Maharashtra 411047</address></li></ul></div>
+        </div></div><div class="footer-bottom"><p>&copy; 2026 Shivkrupa Mobile &amp; Electronics. All rights reserved.</p></div>
+    </footer>
+    <div class="floating-actions" aria-label="Quick contact">
+        <a class="floating-action" href="https://wa.me/919860310070" target="_blank" rel="noopener" aria-label="WhatsApp Shivkrupa">◉<span class="visually-hidden">WhatsApp</span></a>
+        <a class="floating-action call" href="tel:+91-9860310070" aria-label="Call Shivkrupa">☎<span class="visually-hidden">Call</span></a>
+    </div>
+    <script src="static/js/script.js" defer></script>
 </body>
 </html>

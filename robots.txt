@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# EDIT: Replace example.com with the website's live HTTPS domain.
+Sitemap: https://shivkrupa-electronics.onrender.com//sitemap.xml

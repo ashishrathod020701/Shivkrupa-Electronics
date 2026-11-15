@@ -6,33 +6,35 @@ Static, mobile-friendly website for Shivkrupa Mobile & Electronics in Pune. The 
 
 - `index.html` - Home page
 - `services.html` - Repair and sales services
+- `price-guide.html` - TV repair, installation, uninstallation, and accessory prices
 - `about.html` - About the shop
-- `repair.html` - Client-side repair request form
-- `contact.html` - Phone, WhatsApp, address, and Google Maps links
+- `book-home-visit.html` - Home visit booking
+- `tv-service.html` - TV repair services
+- `contact.html` - Phone, WhatsApp, address, and directions
 
 ## Static structure
 
 ```text
 .
 ├── index.html
+├── services.html
 ├── about.html
 ├── contact.html
-├── repair.html
-├── services.html
+├── book-home-visit.html
+├── tv-service.html
+├── price-guide.html
+├── robots.txt
+├── sitemap.xml
 ├── static/
-│   ├── css/style.css
-│   ├── js/script.js
+│   ├── css/
+│   ├── js/
 │   └── images/
-├── app.py
-├── requirements.txt
-└── templates/                 # Preserved Flask source and rollback copy
+└── README.md
 ```
-
-`app.py`, `requirements.txt`, and `templates/` are retained for rollback. They are not used by the static site and can be removed after the Render static deployment has been verified.
 
 ## Booking behavior
 
-The repair form validates name, mobile number, device type, service, problem description, preferred date, and preferred time in the browser. It then formats the details and opens a `https://wa.me/919860310070` link. The optional address/location is included when provided. No booking data is sent to or stored on a server.
+The booking form runs in the browser and opens a WhatsApp link with the booking details. No booking data is sent to or stored on a server.
 
 ## Render Static Site settings
 
@@ -52,7 +54,7 @@ Open `index.html` directly in a browser, or use any static file server. Test all
 ## Git commands
 
 ```powershell
-git add index.html services.html about.html contact.html repair.html static/js/script.js README.md
-git commit -m "Convert website to static Render site"
+git add .gitignore README.md index.html services.html price-guide.html about.html contact.html book-home-visit.html tv-service.html robots.txt sitemap.xml static/
+git commit -m "Update static website"
 git push origin main
 ```
